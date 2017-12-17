@@ -45,6 +45,9 @@ Download the last release and execute the file "MC Engine.exe"
 * Mouse left click to interact with the ui.
 * Drag and drop a .fbx file to import it into the scene.
 * Drag and drop a .png to change the texture.
+* Press '1' to create a firework
+* There's an editor if you click on the object with component particle  
+  that allows you to change and modify different aspects of the particle.  
 
 # MODES
 
@@ -79,6 +82,12 @@ Limitations:
 * Warranty
 
 # CHANGELOG
+*Particle System:  
+
+Added:   
+-You can create and destroy particles 
+-New component particle system
+-Editor to change color, size, velocity of the particles
 
 * V0.6
 Added: 
