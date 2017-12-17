@@ -82,12 +82,11 @@ Limitations:
 * Warranty
 
 # CHANGELOG
-* Particle System:     
-
-Added:             
--You can create and destroy particles        
--New component particle system         
--Editor to change color, size, velocity of the particles        
+* Particle System:    
+Added:               
+- You can create and destroy particles           
+- New component particle system         
+- Editor to change color, size, velocity of the particles        
 
 * V0.6
 Added: 
