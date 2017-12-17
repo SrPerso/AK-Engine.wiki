@@ -1,3 +1,9 @@
+*This has not been our project all the time, we used this making a fork from another engine of a friend of us to make the    particle system.   
+
+Adrian Castillo github: https://github.com/adriancl1  
+
+
+
 # MC ENGINE
 
 This is MC Engine and we will try to create a full working engine for the subject Engines in te university. 
