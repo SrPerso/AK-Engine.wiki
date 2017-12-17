@@ -2,7 +2,7 @@
 
 Adrian Castillo github: https://github.com/adriancl1  
 
-
+We also created a new webpage where we get more indeep on the particlesystem:   https://msamperpalafolls.wixsite.com/pariclesystem   
 
 # MC ENGINE
 
@@ -82,12 +82,12 @@ Limitations:
 * Warranty
 
 # CHANGELOG
-*Particle System:  
+* Particle System:     
 
-Added:   
--You can create and destroy particles 
--New component particle system
--Editor to change color, size, velocity of the particles
+Added:             
+-You can create and destroy particles        
+-New component particle system         
+-Editor to change color, size, velocity of the particles        
 
 * V0.6
 Added: 
